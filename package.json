@@ -6,7 +6,7 @@
   "type": "module",
   "license": "MIT",
   "author": "Akshaj V Nair",
-  "homepage": "https://chasely.vercel.app",
+  "homepage": "https://chasely-akshaj.vercel.app",
   "repository": { "type": "git", "url": "git+https://github.com/akx-vishnu/chasely.git" },
   "keywords": ["invoices", "accounts-receivable", "collections", "cash-flow", "agency", "forecast"],
   "engines": { "node": ">=20" },

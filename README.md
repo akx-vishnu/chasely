@@ -5,7 +5,7 @@
 
 **Get paid sooner without the awkward emails.** Chasely scores every client by how they really pay, drafts the right reminder for the day, tracks promises to pay and forecasts the next eight weeks of cash.
 
-**Live demo: https://chasely.vercel.app** (no sign-up, synthetic data)
+**Live demo: https://chasely-akshaj.vercel.app** (no sign-up, synthetic data)
 
 ![Chasely landing page](docs/landing.png)
 
